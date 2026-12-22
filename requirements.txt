@@ -1,0 +1,7 @@
+pydantic
+ollama
+numpy>=1.26,<3
+pandas>=2.2,<3
+networkx>=3.2,<4
+plotly>=5.20,<7
+streamlit>=1.40,<2

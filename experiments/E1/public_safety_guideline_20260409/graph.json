@@ -1,0 +1,963 @@
+{
+  "version_id": "public_safety_guideline_20260409",
+  "entities": [
+    "이 지침",
+    "공공기관의 운영에 관한 법률 제15조",
+    "공공기관의 운영에 관한 법률 제4조 및 제6조",
+    "공공기관",
+    "안전관리 대상 사업·시설의 종사자",
+    "도급, 용역, 위탁 등의 계약 체결 또는 집행 시",
+    "안전관리",
+    "개념 정의",
+    "안전관리 중점기관",
+    "재정경제부장관이 지정한 기관",
+    "안전관리 전문기관",
+    "산업안전보건법 등 관련 법령에 따른 권한을 위탁받은 기관",
+    "안전관리 대상 사업·시설",
+    "국가핵심기반, 연구실, 건설공사 현장 등",
+    "재정경제부장관",
+    "산업재해 사고사망자 발생 기관, 중대재해 위험성 높은 기관, 주무기관의 장이 요청하는 기관",
+    "안전관리 중점기관으로 지정된 공공기관",
+    "제6장 규정",
+    "안전관리 대상 사업·시설의 안전관리를 위해",
+    "안전경영책임계획",
+    "제6조 제2항 각 호",
+    "산업재해 및 안전사고 감축목표",
+    "안전경영책임계획의 이행 상황",
+    "안전경영책임계획 점검내용, 재해현황 등 별표1 사항 및 당해 연도 계획 주요내용",
+    "제22조 규정",
+    "안전관리등급 심사",
+    "안전 관련 인력 확보 및 배치",
+    "안전 관련 인력 채용 및 전문성 강화",
+    "안전 관련 근로자 평가 우대",
+    "안전보건교육",
+    "공공기관 안전관리등급제 대상기관의 장 및 안전 관련 임원",
+    "안전보건교육 의무 이수",
+    "안전보건교육 실시",
+    "안전관리 책임자",
+    "전담조직",
+    "안전경영위원회",
+    "안전근로협의체",
+    "안전관리 규정",
+    "안전관리 규정 내용",
+    "안전 자체 점검 및 보고",
+    "안전조치 이행",
+    "위험 작업 기준 마련 및 운영",
+    "이상기후 대응 조치",
+    "안전보건 관리",
+    "내부 제안제도 운영",
+    "근로자 참여 보장",
+    "위험성평가 및 조치",
+    "근로자 참여 및 의견 개진",
+    "근로자대표 참여 및 의견 개진",
+    "수급인 위험성평가 결과 점검 및 보완 조치 요구",
+    "주무기관의 장에게 위험성평가 결과 및 조치 결과 제출",
+    "안전관리 대상 사업·시설에서 사고 사망자가 발생한 공공기관",
+    "주무기관의 장에게 위험성평가 결과 및 조치 결과 제출 (전문기관 검토 필요)",
+    "시설물 안전점검",
+    "작업중지 요청제도 운영",
+    "작업중지 요청 시 조치 및 기록 보존",
+    "작업중지 요청 시 불리한 처우 금지",
+    "안전투자",
+    "안전 신기술 및 신제품 개발 지원",
+    "안전경영 시스템 인증 획득 노력",
+    "민간 전문 기관 위탁 시 우수 기관 선정 노력",
+    "공공기관의 임원",
+    "안전관리 책무 및 감독",
+    "주무기관의 장",
+    "임원 해임 또는 해임 건의",
+    "기타공공기관 임원 해임 기준 준용",
+    "부진 경영 실적 임원 해임 건의 또는 요구",
+    "안전 관련 항목 공시",
+    "공공기관이 제조업, 철도운송업, 도시철도운송업, 전기업 등을 운영하는 사업장",
+    "산업재해 통합관리 대상",
+    "안전사고 기록 및 보존",
+    "사망사고 및 사후조치 현황 자료 제출 요청",
+    "자료 제출 의무",
+    "재발방지계획 수립 및 검토",
+    "안전관리등급 부여",
+    "안전관리등급",
+    "안전관리등급 결정 기준",
+    "안전관리등급 결정 절차",
+    "안전관리등급 심사단 운영",
+    "안전관리등급 심사단이 합의한 각 공공기관의 안전관리등급",
+    "안전관리등급 확정",
+    "공공기관운영위원회",
+    "안전관리등급 조정",
+    "안전관리등급 공개",
+    "안전관리등급 비공개",
+    "안전관리등급 심사단",
+    "심사자료 제출 및 현장검증 요구",
+    "심사자료 제출 및 현장검증 협조 의무",
+    "심사결과 조정",
+    "안전관리등급제 운영지침 제정",
+    "시행일",
+    "제5 조 제1 항에 따른 안전관리 중점기관",
+    "지정 또는 해제 시점",
+    "이 지침 시행 이후 최초로 실시하는 안전경영책임계획의 이행실적 점검",
+    "안전경영책임계획 이행실적 점검 기준",
+    "안전기본계획 수립 시기",
+    "법 제6 조에 따라 새롭게 공공기관으로 지정된 기관",
+    "안전기본계획 수립 기한 (신규지정 특례)"
+  ],
+  "predicates": [
+    "제정 목적이 공공기관 사업 및 시설의 안전관리 정하는 것임",
+    "적용 대상이 공공기관으로 지정된 모든 기관임",
+    "국민의 생명과 안전을 경영의 최우선 가치로 두어야 함",
+    "안전사고 예방 및 대응을 위한 안전관리 체계를 구축·운영하여야 함",
+    "계약상대자가 안전 관련 법령을 준수하게 하여 안전사고 예방을 우선적으로 고려하여야 함",
+    "정의가 각종 사고와 재해로부터 사람의 생명과 신체를 보호하고 시설의 안전을 확보하기 위한 모든 활동임",
+    "정의가 공공의 안전을 위해 특별한 관리가 필요한 기관임",
+    "정의가 안전관리 업무를 종합적으로 수행하는 기관임",
+    "정의가 산업안전보건법, 시설물의 안전 및 유지관리에 관한 특별법 등 관련 법령에 따라 관리 또는 안전조치 의무를 지는 사업·시설임",
+    "안전관리 중점기관으로 지정할 수 있음",
+    "지정 요건이 없어지면 지정 해제를 요청할 수 있음",
+    "공공기관 안전관리등급제 대상기관으로 지정하여야 함",
+    "매년 12월 말까지 다음 연도 안전경영책임계획을 수립하여야 함",
+    "전년도 안전경영 활동 실적 및 평가, 안전경영 방침 및 계획, 안전 조직 구성·인원 및 역할, 안전에 관한 시설 및 예산 등 내용을 포함하여야 함",
+    "안전경영책임계획에 산업재해 및 안전사고 감축목표를 포함하여야 함",
+    "주무기관의 장과의 협의를 거쳐 안전경영책임계획을 수립하고 이사회의 승인을 거쳐 확정하여야 함",
+    "매년 1월 말까지 전년도 안전경영책임계획의 이행 실적을 주무기관의 장에게 점검 받아야 함",
+    "매년 1월 말까지 안전경영책임보고서를 작성하여야 함",
+    "안전경영책임보고서를 공시하여야 함",
+    "공공기관의 안전관리등급을 심사함에 있어 안전경영책임보고서 내용의 적정성 및 주요내용 등을 반영할 수 있음",
+    "기관 규모, 업종 및 안전 위험요소 등을 고려하여 필요한 안전 관련 인력을 확보하고 적재적소에 배치하기 위해 노력하여야 함",
+    "안전 관련 분야 전공자 또는 경력자를 채용하거나 전문 교육 이수 등 안전 분야 근로자의 전문성을 높이기 위해 노력하여야 함",
+    "소속 임직원의 안전 관련 근무경력, 전문성, 성과 등을 근무평정, 성과평가 등에서 우대할 수 있음",
+    "소속 경영진, 관리자 및 현장근로자 등을 대상으로 안전보건교육 계획을 수립하고 정기적으로 안전보건교육을 실시하여야 함",
+    "임기 중 1 회 이상 안전관리 전문기관에서 실시하는 교육을 이수하여야 함",
+    "근로자를 채용하거나 업무가 변경된 경우 해당 근로자에 대해 담당업무와 관련한 안전보건교육을 실시하여야 함",
+    "유해하거나 위험한 작업을 담당하는 근로자에 대해 추가적인 안전보건교육을 실시하여야 함",
+    "임원 중 한 명을 안전관리의 책임자로 지명하여야 함",
+    "안전 관련 업무를 총괄하는 전담조직을 기관장 또는 부기관장 직속으로 설치하여 운영하여야 함",
+    "안전에 관한 사항을 심의하기 위해 근로자, 전문가 등이 참여하는 안전경영위원회를 구성·운영하여야 함",
+    "산업안전보건위원회를 설치·운영하는 경우 원·하청 노사 등이 참여하는 안전근로협의체를 별도로 구성·운영하여야 함",
+    "안전관리 대상 사업·시설의 안전을 유지하기 위해 안전관리 규정을 작성하여야 함",
+    "안전에 관한 관리조직과 직무, 안전교육, 사업 및 시설의 안전관리, 사고 조사 및 대책 수립 등 사항을 포함하여야 함",
+    "주기적으로 안전에 관한 자체 점검을 실시하고 그 결과와 개선계획을 주무기관의 장에게 보고하여야 함",
+    "근로자가 작업장에 출입하기 전에 핵심 안전수칙을 포함한 필수 안전조치 사항을 점검하고 안전조치를 준수하지 않은 근로자에 대해서는 퇴거 조치를 하여야 함",
+    "2 인 1 조로 근무하여야 하는 위험 작업과 근속기간이 6 개월 미만인 근로자가 단독으로 수행할 수 없는 작업에 관한 기준을 마련하여 운영하여야 함",
+    "폭염, 한파 등 이상기후가 발생하거나 발생할 우려가 있는 경우 현장근로자가 작업을 중지하고 휴식을 취할 수 있도록 하여야 함",
+    "산재 위험에 상시로 노출되는 근로자에 대한 심리치료를 실시하는 등 안전보건 관리를 위해 노력하여야 함",
+    "소속 직원 및 작업장 근로자가 안전을 위한 개선과제를 제시할 수 있도록 내부 제안제도를 운영하여야 함",
+    "안전관련 각종 회의나 안전보건활동에 근로자의 참여를 보장하여야 함",
+    "산업안전보건법에 따라 위험성평가를 실시하고 위험요인을 발굴하여 필요한 조치를 하여야 함",
+    "산업안전보건법에 따른 위험성 평가를 실시할 경우 해당 사업장의 근로자를 참여시키고 의견을 개진할 수 있도록 하여야 함",
+    "근로자대표가 요구하면 위험성평가 시 근로자 대표를 참여시켜야 하며 의견을 개진할 수 있도록 하여야 함",
+    "사업을 도급하는 경우 수급인이 실시하는 위험성평가 결과를 주기적으로 점검하고 필요한 보완 조치를 요구하여야 함",
+    "위험성평가 결과와 조치 결과를 주무기관의 장에게 제출하여야 함",
+    "위험성평가 결과 및 조치 결과를 안전관리 전문기관의 검토를 받아 주무기관의 장에게 제출하여야 함",
+    "시설물의 안전 및 유지관리에 관한 특별법 및 지속가능한 기반시설 관리 기본법에 따라 소관 시설물의 안전과 기능을 유지하기 위해 정기적으로 안전점검을 실시하여야 함",
+    "근로자가 위험상황을 인지하였을 때 근로자가 발주자 또는 원청에게 직접 일시 작업중지를 요청할 수 있는 제도를 운영하여야 함",
+    "근로자가 작업중지를 요청한 경우 안전 및 보건에 관하여 필요한 조치를 하여야 하며, 요청 내용과 조치 결과를 기록하고 보존하여야 함",
+    "근로자가 위험상황이 있다고 믿을 만한 합리적인 이유가 있을 때에는 작업중지를 요청한 근로자나 근로자가 소속된 수급인에게 불리한 처우를 하여서는 아니 됨",
+    "예산 편성이나 집행 시 안전관리 및 재해예방 관련 사업을 적극적으로 지원하고 투자하여야 함",
+    "사물인터넷, 무인화 기술 등을 활용한 안전 신기술 및 신제품의 개발을 지원하고 이에 대한 이용을 확대하기 위해 노력하여야 함",
+    "안전경영 시스템 인증을 받도록 노력하여야 함",
+    "안전‧보건관리 및 건설재해예방 업무 등을 민간 전문 기관 등에 위탁하고자 할 경우, 고용노동부에서 실시하는 민간 전문기관에 대한 평가결과가 우수한 기관이 선정될 수 있도록 노력하여야 함",
+    "법령과 본 지침에 따른 안전관리 책무와 그 밖에 근로자의 안전과 보건을 위해 필요한 조치를 하여야 하며, 소속 직원이 이를 준수하도록 지시·감독하여야 함",
+    "공기업·준정부기관의 임원이 고의나 중과실로 임원의 직무를 불이행하거나 게을리한 결과 안전관리 대상 사업·시설에서 중대재해, 중대산업사고 등 특정 사고가 발생한 경우에는 해당 임원을 해임하거나 해임을 건의할 수 있음",
+    "기타공공기관의 임원을 해임하거나 해임을 건의하고자 하는 경우에는 공기업·준정부기관 임원 해임 기준을 준용할 수 있음",
+    "경영실적이 부진한 공기업·준정부기관의 임원이 임원 직무 불이행 등으로 해임 또는 해임 건의 대상이 되는 경우에는 해당 임원을 해임을 건의하거나 요구할 수 있음",
+    "법 제11 조와 제12 조 및 공공기관 통합공시에 관한 기준에 따라 안전과 관련한 항목을 공시하여야 함",
+    "사업장의 규모와 관계없이 산업안전보건법 제10 조에 따른 공표의 대상이 됨",
+    "안전사고가 발생했을 때에는 그 발생 사실을 은폐하여서는 아니 되고, 사고의 발생 원인을 면밀히 파악하여 기록하고 보존하여야 함",
+    "공공기관 안전관리 대상 사업·시설의 발주·도급·직영 현장에서 발생한 사망사고 (중대재해 포함) 및 사후조치 현황 자료제출을 요청할 수 있음",
+    "재정경제부장관의 자료제출 요청 시 정당한 이유없이 이를 거부할 수 없음",
+    "제21 조 제1 항 각호에 해당하는 사고가 발생한 경우 재발방지계획을 수립하고, 계획의 적정성 및 이행 여부 등에 대해 안전관리 전문기관의 검토를 받아야 함",
+    "공공기관의 안전수준 향상 및 안전문화 정착을 위해 공공기관의 안전관리 전반을 심사하여 안전관리등급을 부여할 수 있음",
+    "공공기관의 안전역량, 안전수준, 안전성과를 종합적으로 심사하여 5 등급으로 결정됨",
+    "안전관리등급 심사단 합의로 결정되며, 결정전에 공공기관에 이의신청의 기회를 주어야 함",
+    "안전관리등급의 심사 및 결정을 위해 안전관리등급 심사단을 구성하여 운영하여야 함",
+    "공공기관운영위원회의 의결로 확정됨",
+    "안전관리등급이 불합리하다고 판단되는 경우 안전관리등급 심사단의 의견을 들어 조정할 수 있음",
+    "공공기관운영위원회의 의결이 있은 후 안전관리등급을 공개함",
+    "안전관리등급의 공개로 공익을 현저히 해하거나, 공공기관에 중대한 손실이 발생할 우려가 있는 경우에 전부 또는 일부에 대하여 비공개할 것을 의결할 수 있음",
+    "안전관리등급 심사와 관련하여 공공기관에 필요한 자료의 제출 및 현장검증을 요구할 수 있음",
+    "안전관리등급 심사단의 자료 제출 및 현장검증 요청 시 정당한 이유 없이 이를 거부할 수 없음",
+    "공공기관이 정당한 사유없이 심사에 필요한 자료를 제출하지 않거나, 허위자료 제출, 지연 제출 또는 현장검증 방해 등으로 심사에 지장을 초래한 경우에는 해당 공공기관의 심사결과를 조정할 수 있음",
+    "안전관리등급제 대상기관의 범위, 심사기준, 안전관리등급 심사단의 구성, 안전관리등급 결정의 절차 등 운영에 필요한 세부적인 사항을 운영지침으로 정함",
+    "공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+    "법 제8 조에 따른 공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+    "재정경제부장관이 별도로 통보한 날로부터 새로이 지정 또는 해제가 된 것으로 봄",
+    "2020 년 안전기본계획의 이행실적으로 함",
+    "이 지침을 처음으로 시행하는 해에 한하여 제6 조에 따른 안전기본계획을 6 월 말까지 수립함",
+    "지정된 날로부터 3 개월 이내에 안전기본계획을 수립하여야 함"
+  ],
+  "triples": [
+    {
+      "subject": "이 지침",
+      "predicate": "제정 목적이 공공기관 사업 및 시설의 안전관리 정하는 것임",
+      "object": "공공기관의 운영에 관한 법률 제15조",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0001"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "적용 대상이 공공기관으로 지정된 모든 기관임",
+      "object": "공공기관의 운영에 관한 법률 제4조 및 제6조",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:2"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0002"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "국민의 생명과 안전을 경영의 최우선 가치로 두어야 함",
+      "object": "안전관리 대상 사업·시설의 종사자",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:3"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0003"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전사고 예방 및 대응을 위한 안전관리 체계를 구축·운영하여야 함",
+      "object": "안전관리 대상 사업·시설의 종사자",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:3"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0004"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "계약상대자가 안전 관련 법령을 준수하게 하여 안전사고 예방을 우선적으로 고려하여야 함",
+      "object": "도급, 용역, 위탁 등의 계약 체결 또는 집행 시",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:3"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0005"
+    },
+    {
+      "subject": "안전관리",
+      "predicate": "정의가 각종 사고와 재해로부터 사람의 생명과 신체를 보호하고 시설의 안전을 확보하기 위한 모든 활동임",
+      "object": "개념 정의",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:4"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0006"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "정의가 공공의 안전을 위해 특별한 관리가 필요한 기관임",
+      "object": "재정경제부장관이 지정한 기관",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:4"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0007"
+    },
+    {
+      "subject": "안전관리 전문기관",
+      "predicate": "정의가 안전관리 업무를 종합적으로 수행하는 기관임",
+      "object": "산업안전보건법 등 관련 법령에 따른 권한을 위탁받은 기관",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:4"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0008"
+    },
+    {
+      "subject": "안전관리 대상 사업·시설",
+      "predicate": "정의가 산업안전보건법, 시설물의 안전 및 유지관리에 관한 특별법 등 관련 법령에 따라 관리 또는 안전조치 의무를 지는 사업·시설임",
+      "object": "국가핵심기반, 연구실, 건설공사 현장 등",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:4"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0009"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "안전관리 중점기관으로 지정할 수 있음",
+      "object": "산업재해 사고사망자 발생 기관, 중대재해 위험성 높은 기관, 주무기관의 장이 요청하는 기관",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:5"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0010"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "지정 요건이 없어지면 지정 해제를 요청할 수 있음",
+      "object": "재정경제부장관",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:5"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0011"
+    },
+    {
+      "subject": "안전관리 중점기관으로 지정된 공공기관",
+      "predicate": "공공기관 안전관리등급제 대상기관으로 지정하여야 함",
+      "object": "제6장 규정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:5"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0012"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "매년 12월 말까지 다음 연도 안전경영책임계획을 수립하여야 함",
+      "object": "안전관리 대상 사업·시설의 안전관리를 위해",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0013"
+    },
+    {
+      "subject": "안전경영책임계획",
+      "predicate": "전년도 안전경영 활동 실적 및 평가, 안전경영 방침 및 계획, 안전 조직 구성·인원 및 역할, 안전에 관한 시설 및 예산 등 내용을 포함하여야 함",
+      "object": "제6조 제2항 각 호",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0014"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "안전경영책임계획에 산업재해 및 안전사고 감축목표를 포함하여야 함",
+      "object": "산업재해 및 안전사고 감축목표",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0015"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "주무기관의 장과의 협의를 거쳐 안전경영책임계획을 수립하고 이사회의 승인을 거쳐 확정하여야 함",
+      "object": "안전경영책임계획",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0016"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "매년 1월 말까지 전년도 안전경영책임계획의 이행 실적을 주무기관의 장에게 점검 받아야 함",
+      "object": "안전경영책임계획의 이행 상황",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0017"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "매년 1월 말까지 안전경영책임보고서를 작성하여야 함",
+      "object": "안전경영책임계획 점검내용, 재해현황 등 별표1 사항 및 당해 연도 계획 주요내용",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6-1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0018"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전경영책임보고서를 공시하여야 함",
+      "object": "제22조 규정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6-1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0019"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "공공기관의 안전관리등급을 심사함에 있어 안전경영책임보고서 내용의 적정성 및 주요내용 등을 반영할 수 있음",
+      "object": "안전관리등급 심사",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:6-1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0020"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "기관 규모, 업종 및 안전 위험요소 등을 고려하여 필요한 안전 관련 인력을 확보하고 적재적소에 배치하기 위해 노력하여야 함",
+      "object": "안전 관련 인력 확보 및 배치",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:7"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0021"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전 관련 분야 전공자 또는 경력자를 채용하거나 전문 교육 이수 등 안전 분야 근로자의 전문성을 높이기 위해 노력하여야 함",
+      "object": "안전 관련 인력 채용 및 전문성 강화",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:8"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0022"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "소속 임직원의 안전 관련 근무경력, 전문성, 성과 등을 근무평정, 성과평가 등에서 우대할 수 있음",
+      "object": "안전 관련 근로자 평가 우대",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:8"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0023"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "소속 경영진, 관리자 및 현장근로자 등을 대상으로 안전보건교육 계획을 수립하고 정기적으로 안전보건교육을 실시하여야 함",
+      "object": "안전보건교육",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:9"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0024"
+    },
+    {
+      "subject": "공공기관 안전관리등급제 대상기관의 장 및 안전 관련 임원",
+      "predicate": "임기 중 1 회 이상 안전관리 전문기관에서 실시하는 교육을 이수하여야 함",
+      "object": "안전보건교육 의무 이수",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:9"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0025"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "근로자를 채용하거나 업무가 변경된 경우 해당 근로자에 대해 담당업무와 관련한 안전보건교육을 실시하여야 함",
+      "object": "안전보건교육 실시",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:9"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0026"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "유해하거나 위험한 작업을 담당하는 근로자에 대해 추가적인 안전보건교육을 실시하여야 함",
+      "object": "안전보건교육 실시",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:9"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0027"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "임원 중 한 명을 안전관리의 책임자로 지명하여야 함",
+      "object": "안전관리 책임자",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:10"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0028"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "안전 관련 업무를 총괄하는 전담조직을 기관장 또는 부기관장 직속으로 설치하여 운영하여야 함",
+      "object": "전담조직",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:10"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0029"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "안전에 관한 사항을 심의하기 위해 근로자, 전문가 등이 참여하는 안전경영위원회를 구성·운영하여야 함",
+      "object": "안전경영위원회",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:11"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0030"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "산업안전보건위원회를 설치·운영하는 경우 원·하청 노사 등이 참여하는 안전근로협의체를 별도로 구성·운영하여야 함",
+      "object": "안전근로협의체",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:12"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0031"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전관리 대상 사업·시설의 안전을 유지하기 위해 안전관리 규정을 작성하여야 함",
+      "object": "안전관리 규정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:13"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0032"
+    },
+    {
+      "subject": "안전관리 규정",
+      "predicate": "안전에 관한 관리조직과 직무, 안전교육, 사업 및 시설의 안전관리, 사고 조사 및 대책 수립 등 사항을 포함하여야 함",
+      "object": "안전관리 규정 내용",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:13"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0033"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "주기적으로 안전에 관한 자체 점검을 실시하고 그 결과와 개선계획을 주무기관의 장에게 보고하여야 함",
+      "object": "안전 자체 점검 및 보고",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0034"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "근로자가 작업장에 출입하기 전에 핵심 안전수칙을 포함한 필수 안전조치 사항을 점검하고 안전조치를 준수하지 않은 근로자에 대해서는 퇴거 조치를 하여야 함",
+      "object": "안전조치 이행",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0035"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "2 인 1 조로 근무하여야 하는 위험 작업과 근속기간이 6 개월 미만인 근로자가 단독으로 수행할 수 없는 작업에 관한 기준을 마련하여 운영하여야 함",
+      "object": "위험 작업 기준 마련 및 운영",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0036"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "폭염, 한파 등 이상기후가 발생하거나 발생할 우려가 있는 경우 현장근로자가 작업을 중지하고 휴식을 취할 수 있도록 하여야 함",
+      "object": "이상기후 대응 조치",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0037"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "산재 위험에 상시로 노출되는 근로자에 대한 심리치료를 실시하는 등 안전보건 관리를 위해 노력하여야 함",
+      "object": "안전보건 관리",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0038"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "소속 직원 및 작업장 근로자가 안전을 위한 개선과제를 제시할 수 있도록 내부 제안제도를 운영하여야 함",
+      "object": "내부 제안제도 운영",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0039"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전관련 각종 회의나 안전보건활동에 근로자의 참여를 보장하여야 함",
+      "object": "근로자 참여 보장",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:14"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0040"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "산업안전보건법에 따라 위험성평가를 실시하고 위험요인을 발굴하여 필요한 조치를 하여야 함",
+      "object": "위험성평가 및 조치",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:15"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0041"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "산업안전보건법에 따른 위험성 평가를 실시할 경우 해당 사업장의 근로자를 참여시키고 의견을 개진할 수 있도록 하여야 함",
+      "object": "근로자 참여 및 의견 개진",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:15"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0042"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "근로자대표가 요구하면 위험성평가 시 근로자 대표를 참여시켜야 하며 의견을 개진할 수 있도록 하여야 함",
+      "object": "근로자대표 참여 및 의견 개진",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:15"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0043"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "사업을 도급하는 경우 수급인이 실시하는 위험성평가 결과를 주기적으로 점검하고 필요한 보완 조치를 요구하여야 함",
+      "object": "수급인 위험성평가 결과 점검 및 보완 조치 요구",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:15"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0044"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "위험성평가 결과와 조치 결과를 주무기관의 장에게 제출하여야 함",
+      "object": "주무기관의 장에게 위험성평가 결과 및 조치 결과 제출",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:15"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0045"
+    },
+    {
+      "subject": "안전관리 대상 사업·시설에서 사고 사망자가 발생한 공공기관",
+      "predicate": "위험성평가 결과 및 조치 결과를 안전관리 전문기관의 검토를 받아 주무기관의 장에게 제출하여야 함",
+      "object": "주무기관의 장에게 위험성평가 결과 및 조치 결과 제출 (전문기관 검토 필요)",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:15"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0046"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "시설물의 안전 및 유지관리에 관한 특별법 및 지속가능한 기반시설 관리 기본법에 따라 소관 시설물의 안전과 기능을 유지하기 위해 정기적으로 안전점검을 실시하여야 함",
+      "object": "시설물 안전점검",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:16"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0047"
+    },
+    {
+      "subject": "안전관리 대상 사업·시설",
+      "predicate": "근로자가 위험상황을 인지하였을 때 근로자가 발주자 또는 원청에게 직접 일시 작업중지를 요청할 수 있는 제도를 운영하여야 함",
+      "object": "작업중지 요청제도 운영",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:17"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0048"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "근로자가 작업중지를 요청한 경우 안전 및 보건에 관하여 필요한 조치를 하여야 하며, 요청 내용과 조치 결과를 기록하고 보존하여야 함",
+      "object": "작업중지 요청 시 조치 및 기록 보존",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:17"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0049"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "근로자가 위험상황이 있다고 믿을 만한 합리적인 이유가 있을 때에는 작업중지를 요청한 근로자나 근로자가 소속된 수급인에게 불리한 처우를 하여서는 아니 됨",
+      "object": "작업중지 요청 시 불리한 처우 금지",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:17"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0050"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "예산 편성이나 집행 시 안전관리 및 재해예방 관련 사업을 적극적으로 지원하고 투자하여야 함",
+      "object": "안전투자",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:18"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0051"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "사물인터넷, 무인화 기술 등을 활용한 안전 신기술 및 신제품의 개발을 지원하고 이에 대한 이용을 확대하기 위해 노력하여야 함",
+      "object": "안전 신기술 및 신제품 개발 지원",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:19"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0052"
+    },
+    {
+      "subject": "안전관리 중점기관",
+      "predicate": "안전경영 시스템 인증을 받도록 노력하여야 함",
+      "object": "안전경영 시스템 인증 획득 노력",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:19"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0053"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전‧보건관리 및 건설재해예방 업무 등을 민간 전문 기관 등에 위탁하고자 할 경우, 고용노동부에서 실시하는 민간 전문기관에 대한 평가결과가 우수한 기관이 선정될 수 있도록 노력하여야 함",
+      "object": "민간 전문 기관 위탁 시 우수 기관 선정 노력",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:19"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0054"
+    },
+    {
+      "subject": "공공기관의 임원",
+      "predicate": "법령과 본 지침에 따른 안전관리 책무와 그 밖에 근로자의 안전과 보건을 위해 필요한 조치를 하여야 하며, 소속 직원이 이를 준수하도록 지시·감독하여야 함",
+      "object": "안전관리 책무 및 감독",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:20"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0055"
+    },
+    {
+      "subject": "주무기관의 장",
+      "predicate": "공기업·준정부기관의 임원이 고의나 중과실로 임원의 직무를 불이행하거나 게을리한 결과 안전관리 대상 사업·시설에서 중대재해, 중대산업사고 등 특정 사고가 발생한 경우에는 해당 임원을 해임하거나 해임을 건의할 수 있음",
+      "object": "임원 해임 또는 해임 건의",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:21"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0056"
+    },
+    {
+      "subject": "주무기관의 장",
+      "predicate": "기타공공기관의 임원을 해임하거나 해임을 건의하고자 하는 경우에는 공기업·준정부기관 임원 해임 기준을 준용할 수 있음",
+      "object": "기타공공기관 임원 해임 기준 준용",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:21"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0057"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "경영실적이 부진한 공기업·준정부기관의 임원이 임원 직무 불이행 등으로 해임 또는 해임 건의 대상이 되는 경우에는 해당 임원을 해임을 건의하거나 요구할 수 있음",
+      "object": "부진 경영 실적 임원 해임 건의 또는 요구",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:21"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0058"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "법 제11 조와 제12 조 및 공공기관 통합공시에 관한 기준에 따라 안전과 관련한 항목을 공시하여야 함",
+      "object": "안전 관련 항목 공시",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:22"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0059"
+    },
+    {
+      "subject": "공공기관이 제조업, 철도운송업, 도시철도운송업, 전기업 등을 운영하는 사업장",
+      "predicate": "사업장의 규모와 관계없이 산업안전보건법 제10 조에 따른 공표의 대상이 됨",
+      "object": "산업재해 통합관리 대상",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:23"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0060"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전사고가 발생했을 때에는 그 발생 사실을 은폐하여서는 아니 되고, 사고의 발생 원인을 면밀히 파악하여 기록하고 보존하여야 함",
+      "object": "안전사고 기록 및 보존",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:24"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0061"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "공공기관 안전관리 대상 사업·시설의 발주·도급·직영 현장에서 발생한 사망사고 (중대재해 포함) 및 사후조치 현황 자료제출을 요청할 수 있음",
+      "object": "사망사고 및 사후조치 현황 자료 제출 요청",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:24-1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0062"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "재정경제부장관의 자료제출 요청 시 정당한 이유없이 이를 거부할 수 없음",
+      "object": "자료 제출 의무",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:24-1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0063"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "제21 조 제1 항 각호에 해당하는 사고가 발생한 경우 재발방지계획을 수립하고, 계획의 적정성 및 이행 여부 등에 대해 안전관리 전문기관의 검토를 받아야 함",
+      "object": "재발방지계획 수립 및 검토",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:24-2"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0064"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "공공기관의 안전수준 향상 및 안전문화 정착을 위해 공공기관의 안전관리 전반을 심사하여 안전관리등급을 부여할 수 있음",
+      "object": "안전관리등급 부여",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:25"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0065"
+    },
+    {
+      "subject": "안전관리등급",
+      "predicate": "공공기관의 안전역량, 안전수준, 안전성과를 종합적으로 심사하여 5 등급으로 결정됨",
+      "object": "안전관리등급 결정 기준",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:25"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0066"
+    },
+    {
+      "subject": "안전관리등급",
+      "predicate": "안전관리등급 심사단 합의로 결정되며, 결정전에 공공기관에 이의신청의 기회를 주어야 함",
+      "object": "안전관리등급 결정 절차",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:25"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0067"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "안전관리등급의 심사 및 결정을 위해 안전관리등급 심사단을 구성하여 운영하여야 함",
+      "object": "안전관리등급 심사단 운영",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:25"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0068"
+    },
+    {
+      "subject": "안전관리등급 심사단이 합의한 각 공공기관의 안전관리등급",
+      "predicate": "공공기관운영위원회의 의결로 확정됨",
+      "object": "안전관리등급 확정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:26"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0069"
+    },
+    {
+      "subject": "공공기관운영위원회",
+      "predicate": "안전관리등급이 불합리하다고 판단되는 경우 안전관리등급 심사단의 의견을 들어 조정할 수 있음",
+      "object": "안전관리등급 조정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:26"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0070"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "공공기관운영위원회의 의결이 있은 후 안전관리등급을 공개함",
+      "object": "안전관리등급 공개",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:26"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0071"
+    },
+    {
+      "subject": "공공기관운영위원회",
+      "predicate": "안전관리등급의 공개로 공익을 현저히 해하거나, 공공기관에 중대한 손실이 발생할 우려가 있는 경우에 전부 또는 일부에 대하여 비공개할 것을 의결할 수 있음",
+      "object": "안전관리등급 비공개",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:26"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0072"
+    },
+    {
+      "subject": "안전관리등급 심사단",
+      "predicate": "안전관리등급 심사와 관련하여 공공기관에 필요한 자료의 제출 및 현장검증을 요구할 수 있음",
+      "object": "심사자료 제출 및 현장검증 요구",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:27"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0073"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "안전관리등급 심사단의 자료 제출 및 현장검증 요청 시 정당한 이유 없이 이를 거부할 수 없음",
+      "object": "심사자료 제출 및 현장검증 협조 의무",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:27"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0074"
+    },
+    {
+      "subject": "안전관리등급 심사단",
+      "predicate": "공공기관이 정당한 사유없이 심사에 필요한 자료를 제출하지 않거나, 허위자료 제출, 지연 제출 또는 현장검증 방해 등으로 심사에 지장을 초래한 경우에는 해당 공공기관의 심사결과를 조정할 수 있음",
+      "object": "심사결과 조정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:27"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0075"
+    },
+    {
+      "subject": "재정경제부장관",
+      "predicate": "안전관리등급제 대상기관의 범위, 심사기준, 안전관리등급 심사단의 구성, 안전관리등급 결정의 절차 등 운영에 필요한 세부적인 사항을 운영지침으로 정함",
+      "object": "안전관리등급제 운영지침 제정",
+      "source_ids": [
+        "public_safety_guideline_20260409:main:28"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0076"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+      "object": "시행일",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20260409:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0077"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "법 제8 조에 따른 공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+      "object": "시행일",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20240906:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0078"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+      "object": "시행일",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20220831:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0079"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+      "object": "시행일",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20210118:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0080"
+    },
+    {
+      "subject": "제5 조 제1 항에 따른 안전관리 중점기관",
+      "predicate": "재정경제부장관이 별도로 통보한 날로부터 새로이 지정 또는 해제가 된 것으로 봄",
+      "object": "지정 또는 해제 시점",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20210118:2"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0081"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+      "object": "시행일",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20200605:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0082"
+    },
+    {
+      "subject": "이 지침 시행 이후 최초로 실시하는 안전경영책임계획의 이행실적 점검",
+      "predicate": "2020 년 안전기본계획의 이행실적으로 함",
+      "object": "안전경영책임계획 이행실적 점검 기준",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20200605:2"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0083"
+    },
+    {
+      "subject": "이 지침",
+      "predicate": "공공기관운영위원회에서 의결한 후 공공기관에 통보한 날부터 시행됨",
+      "object": "시행일",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20190328:1"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0084"
+    },
+    {
+      "subject": "공공기관",
+      "predicate": "이 지침을 처음으로 시행하는 해에 한하여 제6 조에 따른 안전기본계획을 6 월 말까지 수립함",
+      "object": "안전기본계획 수립 시기",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20190328:2"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0085"
+    },
+    {
+      "subject": "법 제6 조에 따라 새롭게 공공기관으로 지정된 기관",
+      "predicate": "지정된 날로부터 3 개월 이내에 안전기본계획을 수립하여야 함",
+      "object": "안전기본계획 수립 기한 (신규지정 특례)",
+      "source_ids": [
+        "public_safety_guideline_20260409:addendum:20190328:3"
+      ],
+      "triple_id": "public_safety_guideline_20260409:T0086"
+    }
+  ]
+}

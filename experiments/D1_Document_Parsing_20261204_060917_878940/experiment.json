@@ -1,0 +1,14 @@
+{
+  "experiment": {
+    "name": "D1_Document_Parsing",
+    "created_at": "2026-12-04T06:09:17.878940+00:00",
+    "status": "failed"
+  },
+  "documents": [],
+  "llm_calls": [],
+  "error": {
+    "type": "TypeError",
+    "message": "strip expected at most 1 argument, got 2"
+  },
+  "elapsed_sec": 0.007498
+}

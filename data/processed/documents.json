@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "public_safety_guideline",
+    "version_id": "public_safety_guideline_20240906",
+    "title": "공공기관의 안전관리에 관한 지침",
+    "revision_date": "2024-09-06",
+    "organization": "기획재정부",
+    "file_path": "data/raw/guideline_24.txt",
+    "sha256": "e1c0267250901d385a964e5e2aa29f433df9dde17ff484b032be6b014e83059a"
+  },
+  {
+    "document_id": "public_safety_guideline",
+    "version_id": "public_safety_guideline_20260409",
+    "title": "공공기관의 안전관리에 관한 지침",
+    "revision_date": "2026-04-09",
+    "organization": "재정경제부",
+    "file_path": "data/raw/guideline_26.txt",
+    "sha256": "8860c575c69e985072f4fe8b072cae199648632260f7603ad6e38a82e5bfc2ca"
+  }
+]
